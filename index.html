@@ -190,7 +190,9 @@
   .modal{background:var(--cream);border-radius:22px;max-width:680px;width:100%;box-shadow:var(--shadow-lg);position:relative;margin-bottom:40px;animation:rise .25s ease}
   @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
   .modal-hero{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;padding:24px 28px;border-radius:22px 22px 0 0;position:relative}
-  .x{position:absolute;top:16px;right:18px;background:rgba(255,255,255,.16);border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:17px;cursor:pointer;line-height:1}
+  .x{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.2);border:none;color:#fff;width:40px;height:40px;border-radius:50%;font-size:23px;cursor:pointer;line-height:1;display:grid;place-items:center;z-index:30;transition:background .15s;padding:0}
+  .x:hover{background:rgba(255,255,255,.36)}
+  .x:active{transform:scale(.92)}
   .x:hover{background:rgba(255,255,255,.3)}
   .modal-body{padding:22px 28px 28px}
   .m-sec{margin-bottom:20px}
@@ -467,9 +469,9 @@ const CAST = [
 ];
 
 const WELCOME_HIGHLIGHTS = [
-  {t:"The anti-caffeine wind is at your back — and it’s your entire thesis", d:"Energy drinks are under intensifying scrutiny right now (a Jul 21 BeverageDaily headline, the FDA’s caffeine-labeling item on its 2026 agenda, global regulatory pressure). The category is shifting toward ‘calm, no-crash’ energy — but nearly everyone chasing it is still caffeinated (Celsius, Alani, Gorgie, matcha). You’re the zero-caffeine ‘upshift.’ Say ‘energy you make, not borrow’ this week while the conversation is loud — positive and confident, never fear-mongering."},
-  {t:"The reach is rented — the brand is the missing piece", d:"34.8K followers in ~2 months is real momentum, built on a Superfiliate creator firehose. But forty creators are telling forty different stories, and some are making claims that get comments hidden. The single highest-leverage move this week: give every partner ONE story to tell + a green-light/red-line card. Coherence + compliance are what turn rented reach into an owned brand."},
-  {t:"This exact week is built for a refreshing zero-caffeine drink",d:"A record July heat wave has 160M+ people under heat alerts, and Thursday Jul 23 is National Refreshment Day — a purpose-built beverage holiday. ‘Reach for something better in the heat — no caffeine, no jitters, no dehydration spiral’ is the most natural seasonal spine of the summer. Plus a Charli XCX + Shania + WNBA All-Star culture weekend (Jul 24–25) that maps to your audience."},
+  {tag:"COMPETITIVE", t:"Energy-drink scrutiny is spiking — the anti-caffeine shift is live", d:"Energy drinks are under intensifying scrutiny right now (a Jul 21 BeverageDaily headline, the FDA’s caffeine-labeling item on its 2026 agenda, global regulatory pressure). The category is shifting toward ‘calm, no-crash’ energy — but nearly everyone chasing it is still caffeinated (Celsius, Alani, Gorgie, matcha). You’re the zero-caffeine ‘upshift.’ Say ‘energy you make, not borrow’ this week while the conversation is loud — positive and confident, never fear-mongering."},
+  {tag:"CULTURE", t:"NAD+ curiosity is peaking — and so is the skepticism", d:"NAD+ is an active mainstream wellness conversation (IV drips, celebrities, longevity pods), and fresh skeptic coverage is out (NPR, May 2026). Curiosity is high AND scrutiny is high — exactly the moment for an honest, accessible, drinkable version (no needle, no clinic, no four-figure bill). Worth riding: the ‘straight talk’ angle — what you DON’T claim, with the disclaimer — never ‘reverses aging.’"},
+  {tag:"SEASONAL", t:"This exact week is built for a refreshing zero-caffeine drink",d:"A record July heat wave has 160M+ people under heat alerts, and Thursday Jul 23 is National Refreshment Day — a purpose-built beverage holiday. ‘Reach for something better in the heat — no caffeine, no jitters, no dehydration spiral’ is the most natural seasonal spine of the summer. Plus a Charli XCX + Shania + WNBA All-Star culture weekend (Jul 24–25) that maps to your audience."},
 ];
 const WELCOME_MOVES = [
   {t:"Give the creator army one story — ship the Creator Playbook", d:"Send every Superfiliate partner the message spine (‘real energy you make, not borrow’) + the green-light/red-line claims card + disclosure rules this week. Turn forty scattered, sometimes-risky posts into one coherent, compliant chorus. This is the unlock that converts rented reach into a brand — at zero new spend — and it’s where the anti-caffeine position (see RE-0720-1) becomes everyone’s line, not just yours."},
@@ -637,17 +639,17 @@ function MondayMemo({onClose,onGo}){
           <button className="x" onClick={onClose}>×</button>
           <div style={{fontFamily:'JetBrains Mono',fontSize:11,letterSpacing:'.1em',opacity:.85}}>{WEEK}</div>
           <h1 style={{fontSize:27,margin:'6px 0 2px',fontWeight:900}}>The Monday Memo</h1>
-          <div style={{fontFamily:'Fraunces',fontStyle:'italic',fontSize:14,opacity:.92}}>your week at a glance — a first read to react to, not a finished plan</div>
+          <div style={{fontFamily:'Fraunces',fontStyle:'italic',fontSize:14,opacity:.92}}>your weekly TL;DR — the culture + competitive signals worth riding this week</div>
         </div>
         <div className="modal-body">
           <div className="m-sec">
-            <div className="m-sec-label">📖 The Read</div>
+            <div className="m-sec-label">📖 The TL;DR</div>
             <div style={{background:'var(--paper)',border:'1px solid var(--border)',borderLeft:'4px solid var(--brand)',borderRadius:12,padding:'16px 18px',fontFamily:'Fraunces',fontSize:16,lineHeight:1.55,fontStyle:'italic'}}>
-              "You did the hard part — 34.8K followers in two months, a genuinely differentiated position (zero-caffeine ‘real energy’), and a red-hot category. But the reach is rented: forty creators are telling forty different stories, the ‘cellular energy’ benefit is invisible so nobody can feel it, and some paid posts are making claims that get comments hidden. The three moves below give the creator army one story, make the benefit FELT (not explained), and keep every claim in-bounds — this week, while energy-drink scrutiny and a record heat wave hand you the moment."
+              "This week’s TL;DR — the moment is handing you three things to ride. Competitively, energy drinks are under fresh scrutiny (a Jul 21 BeverageDaily headline; the FDA’s caffeine-labeling item on its 2026 agenda), so the anti-caffeine conversation is loud. In the culture, NAD+ curiosity is peaking right alongside the skepticism — the opening for an honest, drinkable, no-IV version. And seasonally, a record heat wave plus National Refreshment Day (Thu Jul 23) make it peak week for a cold, zero-caffeine refresh. One throughline: lead with the feeling, keep every claim in-bounds. Here’s what’s moving — and what’s worth riding."
             </div>
           </div>
-          <div className="m-sec"><div className="m-sec-label">📡 3 Signals This Week</div>
-            {WELCOME_HIGHLIGHTS.map((s,i)=>(<div key={i} style={{display:'flex',gap:12,padding:'11px 0',borderBottom:i<WELCOME_HIGHLIGHTS.length-1?'1px dashed var(--border)':'none'}}><div style={{fontFamily:'Poppins',fontWeight:900,color:'var(--brand)',fontSize:17,minWidth:18}}>{i+1}</div><div><div style={{fontWeight:800,fontSize:13.5,marginBottom:2}}>{s.t}</div><div style={{fontSize:12.5,color:'var(--ink-soft)',lineHeight:1.45}}>{s.d}</div></div></div>))}
+          <div className="m-sec"><div className="m-sec-label">📡 This Week’s Signals — culture + competitive</div>
+            {WELCOME_HIGHLIGHTS.map((s,i)=>(<div key={i} style={{display:'flex',gap:12,padding:'11px 0',borderBottom:i<WELCOME_HIGHLIGHTS.length-1?'1px dashed var(--border)':'none'}}><div style={{fontFamily:'Poppins',fontWeight:900,color:'var(--brand)',fontSize:17,minWidth:18}}>{i+1}</div><div><div style={{fontWeight:800,fontSize:13.5,marginBottom:2}}><span style={{fontFamily:'JetBrains Mono',fontSize:9,fontWeight:800,letterSpacing:'.06em',color:'var(--brand)',background:'var(--brand-light)',padding:'2px 6px',borderRadius:5,marginRight:7,verticalAlign:'middle'}}>{s.tag}</span>{s.t}</div><div style={{fontSize:12.5,color:'var(--ink-soft)',lineHeight:1.45}}>{s.d}</div></div></div>))}
           </div>
           <div className="m-sec"><div className="m-sec-label">🎯 The 3 Moves This Week</div>
             {WELCOME_MOVES.map((m,i)=>(<div key={i} style={{background:'var(--paper)',border:'1px solid var(--border)',borderRadius:12,padding:'12px 14px',marginBottom:8}}><div style={{fontWeight:800,fontSize:13.5,marginBottom:3}}>→ {m.t}</div><div style={{fontSize:12.5,color:'var(--ink-soft)',lineHeight:1.45}}>{m.d}</div></div>))}
