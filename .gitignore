@@ -1,0 +1,8 @@
+# never commit secrets — API keys live in Vercel env vars only
+.env
+.env.*
+*.key
+.vercel
+.DS_Store
+Thumbs.db
+# this repo is index.html + api/ only. Strategy docs stay in the working repo.
